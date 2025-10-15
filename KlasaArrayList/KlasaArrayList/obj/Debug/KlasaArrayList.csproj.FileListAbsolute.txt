@@ -1,0 +1,10 @@
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\bin\Debug\KlasaArrayList.exe.config
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\bin\Debug\KlasaArrayList.exe
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\bin\Debug\KlasaArrayList.pdb
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.csproj.AssemblyReference.cache
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.Form1.resources
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.Properties.Resources.resources
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.csproj.GenerateResource.cache
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.csproj.CoreCompileInputs.cache
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.exe
+C:\Users\Gigabyte\source\repos\KlasaArrayList\KlasaArrayList\obj\Debug\KlasaArrayList.pdb
